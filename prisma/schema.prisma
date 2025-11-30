@@ -1,0 +1,48 @@
+generator client {
+  provider        = "prisma-client-js"
+  previewFeatures = ["driverAdapters"]
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Unit {
+  id           Int           @id @default(autoincrement())
+  name         String        @unique
+  abbreviation String        @unique
+  createdAt    DateTime      @default(now())
+  rawMaterials RawMaterial[]
+}
+
+model RawMaterial {
+  id          Int                 @id @default(autoincrement())
+  name        String
+  price       Float
+  quantity    Float
+  createdAt   DateTime            @default(now())
+  updatedAt   DateTime            @updatedAt
+  unitId      Int
+  url         String?
+  ingredients ProductIngredient[]
+  unit        Unit                @relation(fields: [unitId], references: [id])
+}
+
+model Product {
+  id          Int                 @id @default(autoincrement())
+  name        String
+  createdAt   DateTime            @default(now())
+  updatedAt   DateTime            @updatedAt
+  ingredients ProductIngredient[]
+}
+
+model ProductIngredient {
+  id            Int         @id @default(autoincrement())
+  productId     Int
+  rawMaterialId Int
+  quantity      Float
+  product       Product     @relation(fields: [productId], references: [id])
+  rawMaterial   RawMaterial @relation(fields: [rawMaterialId], references: [id])
+
+  @@unique([productId, rawMaterialId])
+}

@@ -1,0 +1,67 @@
+{
+    "HomePage": {
+        "title": "Cost Estimator",
+        "subtitle": "Calculate your product costs easily"
+    },
+    "Navigation": {
+        "materials": "Raw Materials",
+        "products": "Products",
+        "home": "Home",
+        "menu": "Menu",
+        "language": "Language"
+    },
+    "MaterialsPage": {
+        "title": "Raw Materials",
+        "add": "Add Raw Material",
+        "edit": "Edit Raw Material",
+        "table": {
+            "name": "Name",
+            "price": "Price",
+            "quantity": "Quantity",
+            "unit": "Unit",
+            "costPerUnit": "Cost per Unit",
+            "url": "URL",
+            "viewUrl": "View URL",
+            "actions": "Actions"
+        },
+        "form": {
+            "save": "Save",
+            "saving": "Saving...",
+            "selectUnit": "Select unit"
+        },
+        "delete": "Delete",
+        "search": {
+            "placeholder": "Search by name...",
+            "searching": "Searching..."
+        }
+    },
+    "ProductsPage": {
+        "title": "Products",
+        "add": "Add Product",
+        "edit": "Edit Product",
+        "table": {
+            "name": "Name",
+            "cost": "Total Cost",
+            "ingredients": "Ingredients",
+            "actions": "Actions",
+            "totalWeight": "Total Weight",
+            "pricePerGram": "Price per Gram",
+            "calculatePriceByGrams": "Calculate Price by Grams"
+        },
+        "form": {
+            "name": "Product Name",
+            "ingredients": "Ingredients",
+            "addIngredient": "Add Ingredient",
+            "selectIngredient": "Select Ingredient",
+            "quantity": "Quantity",
+            "save": "Save",
+            "saving": "Saving...",
+            "grams": "Grams"
+        },
+        "delete": "Delete",
+        "search": {
+            "placeholder": "Search by name...",
+            "searching": "Searching..."
+        }
+    }
+}

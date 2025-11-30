@@ -1,0 +1,67 @@
+{
+    "HomePage": {
+        "title": "Estimador de Costos",
+        "subtitle": "Calcula el costo de tus productos fácilmente"
+    },
+    "Navigation": {
+        "materials": "Materias Primas",
+        "products": "Productos",
+        "home": "Inicio",
+        "menu": "Menú",
+        "language": "Idioma"
+    },
+    "MaterialsPage": {
+        "title": "Materias Primas",
+        "add": "Agregar Materia Prima",
+        "edit": "Editar Materia Prima",
+        "table": {
+            "name": "Nombre",
+            "price": "Precio",
+            "quantity": "Cantidad",
+            "unit": "Unidad",
+            "costPerUnit": "Costo por Unidad",
+            "url": "URL",
+            "viewUrl": "Ver URL",
+            "actions": "Acciones"
+        },
+        "form": {
+            "save": "Guardar",
+            "saving": "Guardando...",
+            "selectUnit": "Seleccionar unidad"
+        },
+        "delete": "Eliminar",
+        "search": {
+            "placeholder": "Buscar por nombre...",
+            "searching": "Buscando..."
+        }
+    },
+    "ProductsPage": {
+        "title": "Productos",
+        "add": "Agregar Producto",
+        "edit": "Editar Producto",
+        "table": {
+            "name": "Nombre",
+            "cost": "Costo Total",
+            "ingredients": "Ingredientes",
+            "actions": "Acciones",
+            "totalWeight": "Peso Total",
+            "pricePerGram": "Precio por Gramo",
+            "calculatePriceByGrams": "Calcular Precio por Gramos"
+        },
+        "form": {
+            "name": "Nombre del Producto",
+            "ingredients": "Ingredientes",
+            "addIngredient": "Agregar Ingrediente",
+            "selectIngredient": "Seleccionar Ingrediente",
+            "quantity": "Cantidad",
+            "save": "Guardar",
+            "saving": "Guardando...",
+            "grams": "Gramos"
+        },
+        "delete": "Eliminar",
+        "search": {
+            "placeholder": "Buscar por nombre...",
+            "searching": "Buscando..."
+        }
+    }
+}
